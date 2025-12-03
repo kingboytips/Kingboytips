@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily Bet Picks</title>
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: auto; padding: 20px; }
+        .date { color: #666; }
+        .pick { border-left: 4px solid green; padding: 10px; margin: 10px 0; }
+        .win { border-left-color: green; background: #f0fff0; }
+        .loss { border-left-color: red; background: #fff0f0; }
+        .pending { border-left-color: orange; }
+        table { width: 100%; border-collapse: collapse; }
+        th { background: #f5f5f5; }
+        td, th { padding: 8px; border: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <h1>🎯 Daily Betting Picks</h1>
+    <p class="date">Updated: January 15, 2024</p>
+    
+    <h2>📅 Today's Picks</h2>
+    <div class="pick pending">
+        <strong>NBA:</strong> Lakers -5.5 @ 1.90<br>
+        <small>Stake: 2 units • Status: Pending</small>
+    </div>
+    
+    <h2>📊 Performance</h2>
+    <table>
+        <tr><th>Period</th><th>Record</th><th>Profit</th><th>ROI</th></tr>
+        <tr><td>Today</td><td>0-0</td><td>0u</td><td>0%</td></tr>
+        <tr><td>This Week</td><td>8-3</td><td>+5.2u</td><td>15%</td></tr>
+        <tr><td>All Time</td><td>45-32</td><td>+13.5u</td><td>9%</td></tr>
+    </table>
+    
+    <h2>📝 Last 7 Days</h2>
+    <table>
+        <tr><th>Date</th><th>Pick</th><th>Result</th><th>Profit</th></tr>
+        <tr><td>Jan 14</td><td>Packers +3.5</td><td>✅ Win</td><td>+1.0u</td></tr>
+        <tr><td>Jan 14</td><td>Bucks ML</td><td>❌ Loss</td><td>-1.0u</td></tr>
+    </table>
+    
+    <hr>
+    <p><small>Disclaimer: For entertainment only. Bet responsibly. 18+ only.</small></p>
+</body>
+</html>
